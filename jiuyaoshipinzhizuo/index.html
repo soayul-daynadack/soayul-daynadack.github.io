@@ -1,0 +1,708 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>九幺视频制作厂_短视频拍摄制作团队_企业宣传片定制机构</title>
+<meta name="description" content="九幺视频制作厂是专注短视频拍摄、企业宣传片制作与品牌影像定制的内容制作机构，提供策划脚本、拍摄剪辑、包装调色一体化服务。">
+<meta name="keywords" content="九幺视频制作厂,短视频制作,企业宣传片,视频拍摄团队,品牌影像定制">
+<meta name="author" content="九幺视频制作厂">
+<meta property="og:title" content="九幺视频制作厂_短视频拍摄制作团队_企业宣传片定制机构">
+<meta property="og:description" content="九幺视频制作厂提供短视频拍摄制作、企业宣传片定制、品牌影像全流程服务。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.jiuyao-video.cn/">
+<style>
+:root{
+  --brand:#1f6f5c;
+  --brand-dark:#154f42;
+  --brand-light:#e6f2ee;
+  --accent:#e2703a;
+  --ink:#1c2b2a;
+  --muted:#5c6e6c;
+  --line:#d6e2df;
+  --bg:#f6faf9;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(21,79,66,.08);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--accent);}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px;}
+.container{width:92%;max-width:1180px;margin:0 auto;}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;}
+h1{font-size:clamp(1.7rem,4vw,2.75rem);}
+h2{font-size:clamp(1.35rem,2.6vw,2rem);}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem);}
+p{margin:0 0 1em;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,250,249,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{
+  font-weight:800;font-size:1.15rem;letter-spacing:.02em;
+  color:var(--brand-dark);white-space:nowrap;
+}
+.logo span{color:var(--accent);}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;font-size:1rem;color:var(--brand-dark);cursor:pointer;
+}
+.nav ul{display:flex;gap:1.2rem;list-style:none;margin:0;padding:0;}
+.nav a{font-size:.95rem;font-weight:600;padding:.25rem 0;border-bottom:2px solid transparent;}
+.nav a:hover,.nav a:focus-visible{border-bottom-color:var(--accent);}
+.header-cta{
+  background:var(--brand);color:#fff;padding:.5rem 1rem;border-radius:999px;
+  font-weight:700;font-size:.9rem;transition:background .2s;
+}
+.header-cta:hover,.header-cta:focus-visible{background:var(--brand-dark);color:#fff;}
+
+/* hero */
+.hero{
+  padding:clamp(2.5rem,6vw,4.5rem) 0;
+  background:linear-gradient(135deg,#e6f2ee 0%,#f6faf9 55%,#eef4f2 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;}
+.eyebrow{
+  display:inline-block;background:var(--brand-light);color:var(--brand-dark);
+  font-size:.8rem;font-weight:700;letter-spacing:.08em;padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero p.lead{font-size:1.05rem;color:var(--muted);max-width:38rem;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.7rem 1.4rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s ease,background .2s,color .2s;
+}
+.btn:hover{transform:translateY(-2px);}
+.btn-primary{background:var(--brand);color:#fff;}
+.btn-primary:hover{background:var(--brand-dark);color:#fff;}
+.btn-ghost{border-color:var(--brand);color:var(--brand-dark);background:transparent;}
+.btn-ghost:hover{background:var(--brand-light);color:var(--brand-dark);}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:1.8rem;}
+.hero-stats div strong{display:block;font-size:1.5rem;color:var(--brand-dark);}
+.hero-stats div span{font-size:.85rem;color:var(--muted);}
+
+/* sections */
+section{padding:clamp(2.2rem,5vw,4rem) 0;}
+.section-head{max-width:46rem;margin-bottom:1.8rem;}
+.section-head p{color:var(--muted);}
+.bg-alt{background:#eef5f3;}
+
+/* filter / search */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.6rem;}
+.search-input{
+  flex:1 1 220px;padding:.6rem .9rem;border:1px solid var(--line);border-radius:10px;
+  font-size:.95rem;background:#fff;color:var(--ink);
+}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem;}
+.tag-btn{
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.35rem .9rem;font-size:.85rem;cursor:pointer;color:var(--muted);transition:all .2s;
+}
+.tag-btn:hover{border-color:var(--brand);color:var(--brand-dark);}
+.tag-btn[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+
+/* cards */
+.grid{display:grid;gap:1.3rem;grid-template-columns:repeat(3,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcd6cf;}
+.card img{aspect-ratio:16/10;object-fit:cover;}
+.card-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;flex:1;}
+.card-body h3{margin-bottom:.4rem;}
+.card-body p{color:var(--muted);font-size:.92rem;flex:1;}
+.badge{display:inline-block;font-size:.72rem;font-weight:700;color:var(--brand-dark);background:var(--brand-light);padding:.15rem .6rem;border-radius:999px;margin-bottom:.5rem;}
+.card-actions{display:flex;gap:.6rem;margin-top:.8rem;flex-wrap:wrap;}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .8rem;
+  font-size:.82rem;cursor:pointer;color:var(--muted);transition:all .2s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-dark);}
+.mini-btn.liked{color:#fff;background:var(--accent);border-color:var(--accent);}
+.mini-btn.saved{color:#fff;background:var(--brand);border-color:var(--brand);}
+.empty-hint{display:none;color:var(--muted);padding:1.2rem 0;}
+
+/* process */
+.steps{display:grid;gap:1.1rem;grid-template-columns:repeat(4,1fr);}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;
+  transition:transform .2s,box-shadow .2s;
+}
+.step:hover{transform:translateY(-3px);box-shadow:var(--shadow);}
+.step .num{
+  width:2.2rem;height:2.2rem;border-radius:50%;background:var(--brand-light);color:var(--brand-dark);
+  display:flex;align-items:center;justify-content:center;font-weight:800;margin-bottom:.7rem;
+}
+.step p{font-size:.9rem;color:var(--muted);margin:0;}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);margin-bottom:.8rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;font-size:.98rem;font-weight:700;
+  color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q::after{content:"+";font-size:1.2rem;color:var(--brand);transition:transform .2s;}
+.faq-item.open .faq-q::after{content:"–";}
+.faq-a{display:none;padding:0 1.1rem 1rem;color:var(--muted);font-size:.93rem;}
+.faq-item.open .faq-a{display:block;}
+
+/* talent */
+.talent-grid{display:grid;gap:1.2rem;grid-template-columns:repeat(4,1fr);}
+.talent{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem;text-align:center;}
+.talent img{border-radius:50%;width:5.5rem;height:5.5rem;object-fit:cover;margin:0 auto .7rem;}
+.talent h3{margin-bottom:.2rem;font-size:1rem;}
+.talent span{font-size:.82rem;color:var(--muted);}
+
+/* cta band */
+.cta-band{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand));
+  color:#fff;border-radius:var(--radius);padding:clamp(1.6rem,4vw,2.6rem);
+  display:flex;flex-wrap:wrap;gap:1.2rem;align-items:center;justify-content:space-between;
+}
+.cta-band h2{color:#fff;margin-bottom:.3rem;}
+.cta-band p{color:#d8ebe5;margin:0;}
+.cta-band .btn-primary{background:#fff;color:var(--brand-dark);}
+.cta-band .btn-primary:hover{background:var(--brand-light);color:var(--brand-dark);}
+
+/* footer */
+.site-footer{background:#12332b;color:#cfe3dd;padding:2.4rem 0 1.4rem;}
+.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:1.8rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.6rem;}
+.site-footer p{font-size:.9rem;color:#a9c8bf;}
+.site-footer ul{list-style:none;margin:0;padding:0;}
+.site-footer li{margin-bottom:.4rem;font-size:.9rem;}
+.site-footer a{color:#cfe3dd;}
+.site-footer a:hover{color:#fff;}
+.copyright{border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:1rem;font-size:.82rem;color:#9dbdb3;text-align:center;}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,1.5rem);
+  background:var(--brand-dark);color:#fff;padding:.65rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:all .25s ease;z-index:100;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+/* back to top */
+.to-top{
+  position:fixed;right:1rem;bottom:1.2rem;width:2.8rem;height:2.8rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+
+/* responsive */
+@media (max-width:1024px){
+  .grid{grid-template-columns:repeat(2,1fr);}
+  .steps{grid-template-columns:repeat(2,1fr);}
+  .talent-grid{grid-template-columns:repeat(2,1fr);}
+  .hero-grid{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  .nav{display:none;position:absolute;left:0;right:0;top:100%;background:#f6faf9;border-bottom:1px solid var(--line);padding:.6rem 4%;}
+  .nav.open{display:block;}
+  .nav ul{flex-direction:column;gap:.2rem;}
+  .nav a{display:block;padding:.55rem 0;}
+  .header-cta{display:none;}
+  .grid,.steps,.talent-grid{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  .hero-stats{gap:1rem 1.6rem;}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"九幺视频制作厂",
+  "url":"https://www.jiuyao-video.cn/",
+  "description":"九幺视频制作厂是专注短视频拍摄、企业宣传片制作与品牌影像定制的内容制作机构。",
+  "slogan":"用镜头讲清楚品牌故事",
+  "areaServed":"CN",
+  "foundingDate":"2016",
+  "sameAs":["https://www.jiuyao-video.cn/"],
+  "contactPoint":{
+    "@type":"ContactPoint",
+    "contactType":"业务咨询",
+    "email":"hello@jiuyao-video.cn",
+    "availableLanguage":["zh-CN"]
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header" id="top">
+  <div class="container header-inner">
+    <a class="logo" href="#top">九幺视频制作<span>厂</span></a>
+    <button class="nav-toggle" id="navToggle" aria-controls="mainNav" aria-expanded="false">菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#services">业务范围</a></li>
+        <li><a href="#process">制作流程</a></li>
+        <li><a href="#cases">代表作品</a></li>
+        <li><a href="#team">主创团队</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">合作联系</a></li>
+      </ul>
+    </nav>
+    <a class="header-cta" href="#contact">预约拍摄沟通</a>
+  </div>
+</header>
+
+<main>
+
+<section class="hero">
+  <div class="container hero-grid">
+    <div>
+      <span class="eyebrow">内容制作 · 影像策划</span>
+      <h1>九幺视频制作厂，把品牌故事拍成看得懂的画面</h1>
+      <p class="lead">九幺视频制作厂成立于2016年，是一支以策划先行、拍摄扎实、后期讲究为底色的影像团队。我们围绕短视频拍摄制作、企业宣传片、品牌广告片与产品短片，提供从创意脚本到成片交付的一体化服务，帮助客户在有限的时间里把信息讲清楚、把质感立起来。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#contact">获取拍摄方案</a>
+        <a class="btn btn-ghost" href="#cases">查看代表作品</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>320+</strong><span>累计交付项目</span></div>
+        <div><strong>9年</strong><span>影像制作经验</span></div>
+        <div><strong>48h</strong><span>快速脚本响应</span></div>
+      </div>
+    </div>
+    <figure class="hero-figure">
+      <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=1200&q=80" alt="九幺视频制作厂拍摄团队在影棚内架设灯光与摄影机准备拍摄" loading="lazy" width="1200" height="900">
+    </figure>
+  </div>
+</section>
+
+<section id="services">
+  <div class="container">
+    <div class="section-head">
+      <h2>九幺视频制作厂的业务范围</h2>
+      <p>我们把影像需求拆成可执行的模块：先想清楚说什么，再决定怎么拍。不同预算、不同平台、不同传播目标，都能在九幺视频制作厂找到匹配的制作方案。</p>
+    </div>
+    <div class="grid">
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=800&q=80" alt="九幺视频制作厂执行短视频拍摄现场，摄影师手持稳定器跟拍人物" loading="lazy" width="800" height="500">
+        <div class="card-body">
+          <span class="badge">短视频</span>
+          <h3>短视频拍摄制作</h3>
+          <p>面向抖音、视频号、小红书等平台的竖屏与横屏短视频，包含选题拆解、分镜脚本、实景拍摄与节奏剪辑，适合门店引流、产品种草与品牌日常更新。</p>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80" alt="九幺视频制作厂为企业拍摄宣传片时的电影机与镜头特写" loading="lazy" width="800" height="500">
+        <div class="card-body">
+          <span class="badge">宣传片</span>
+          <h3>企业宣传片定制</h3>
+          <p>从企业定位出发构建叙事结构，结合访谈、实景与航拍素材，呈现团队面貌与生产流程。成片可用于展会播放、投资路演与官网首页。</p>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1574717024592-1b9a2f4a6e8e?auto=format&fit=crop&w=800&q=80" alt="九幺视频制作厂后期剪辑台上进行调色与画面合成的工作画面" loading="lazy" width="800" height="500">
+        <div class="card-body">
+          <span class="badge">后期包装</span>
+          <h3>剪辑包装与调色</h3>
+          <p>统一的视觉规范、字体层级与转场逻辑，配合达芬奇调色建立品牌影像风格。字幕、图形动画与音效设计同步推进，让成片更耐看。</p>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1601506521937-0121a7fc2a6b?auto=format&fit=crop&w=800&q=80" alt="九幺视频制作厂产品广告片拍摄，产品置于布光台上进行细节特写" loading="lazy" width="800" height="500">
+        <div class="card-body">
+          <span class="badge">广告片</span>
+          <h3>品牌广告片拍摄</h3>
+          <p>围绕核心卖点设计视觉钩子，用光线与构图为产品质感加分。适合新品上市、节点促销与品牌年度形象升级。</p>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1533227268428-f9ed0900fb3b?auto=format&fit=crop&w=800&q=80" alt="九幺视频制作厂为访谈节目布置双机位与收音设备的现场" loading="lazy" width="800" height="500">
+        <div class="card-body">
+          <span class="badge">访谈纪实</span>
+          <h3>人物访谈与纪实拍摄</h3>
+          <p>通过前期沟通梳理受访者表达脉络，双机位拍摄与专业收音保证信息完整。适合创始人故事、品牌溯源与员工风采类内容。</p>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=80" alt="九幺视频制作厂摄制组在户外进行航拍与多机位协同拍摄" loading="lazy" width="800" height="500">
+        <div class="card-body">
+          <span class="badge">航拍</span>
+          <h3>航拍与多机位协同</h3>
+          <p>园区全景、城市地标与活动现场需要更开阔的视角。我们提供航拍、云台与多机位同期拍摄方案，提升画面的信息密度。</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="process" class="bg-alt">
+  <div class="container">
+    <div class="section-head">
+      <h2>九幺视频制作厂的四步制作流程</h2>
+      <p>稳定的流程比灵感更可靠。九幺视频制作厂把每个项目拆成四个可验收的节点，让沟通有依据、进度可预期。</p>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <div class="num">1</div>
+        <h3>需求沟通</h3>
+        <p>明确传播目标、投放平台与时间节点，评估预算区间与所需人员配置，给出初步可行性判断。</p>
+      </div>
+      <div class="step">
+        <div class="num">2</div>
+        <h3>脚本分镜</h3>
+        <p>输出文字脚本、分镜表与参考画面，确认节奏与信息重点，减少现场返工带来的时间损耗。</p>
+      </div>
+      <div class="step">
+        <div class="num">3</div>
+        <h3>现场拍摄</h3>
+        <p>提前勘景、落位灯光与收音方案，拍摄当日按分镜推进，同时预留即兴素材的拍摄窗口。</p>
+      </div>
+      <div class="step">
+        <div class="num">4</div>
+        <h3>后期交付</h3>
+        <p>粗剪确认结构，精剪统一节奏，调色包装后交付多版本成片，并提供不同平台适配格式。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="cases">
+  <div class="container">
+    <div class="section-head">
+      <h2>代表作品与项目动态</h2>
+      <p>以下为九幺视频制作厂近期参与的项目记录，可按类型筛选，也可输入关键词快速查找相关案例。</p>
+    </div>
+    <div class="toolbar">
+      <label class="visually-hidden" for="caseSearch">搜索案例</label>
+      <input class="search-input" id="caseSearch" type="search" placeholder="搜索案例，如：宣传片、门店、航拍" aria-label="搜索案例">
+      <div class="tags" role="group" aria-label="案例类型筛选">
+        <button class="tag-btn" data-tag="all" aria-pressed="true">全部</button>
+        <button class="tag-btn" data-tag="宣传片" aria-pressed="false">宣传片</button>
+        <button class="tag-btn" data-tag="短视频" aria-pressed="false">短视频</button>
+        <button class="tag-btn" data-tag="广告片" aria-pressed="false">广告片</button>
+        <button class="tag-btn" data-tag="访谈" aria-pressed="false">访谈</button>
+      </div>
+    </div>
+    <div class="grid" id="caseGrid">
+      <article class="card" data-tag="宣传片" data-keywords="宣传片 制造 工厂 园区">
+        <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=800&q=80" alt="九幺视频制作厂为制造企业拍摄宣传片的智能生产线场景" loading="lazy" width="800" height="500">
+        <div class="card-body">
+          <span class="badge">宣传片</span>
+          <h3>制造企业年度宣传片</h3>
+          <p>四天勘景加两天拍摄，呈现从研发到交付的完整链条。成片在展会与官网同步使用，信息传达更集中。</p>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" data-base="128">赞同 128</button>
+            <button class="mini-btn save-btn">收藏</button>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-tag="短视频" data-keywords="短视频 门店 探店 竖屏">
+        <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=800&q=80" alt="九幺视频制作厂拍摄门店短视频时使用竖屏构图记录咖啡制作过程" loading="lazy" width="800" height="500">
+        <div class="card-body">
+          <span class="badge">短视频</span>
+          <h3>连锁门店探店短视频</h3>
+          <p>为连锁品牌制作系列竖屏内容，统一开场钩子与结尾引导，支持一次拍摄多条分发。</p>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" data-base="96">赞同 96</button>
+            <button class="mini-btn save-btn">收藏</button>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-tag="广告片" data-keywords="广告片 产品 新品 布光">
+        <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=800&q=80" alt="九幺视频制作厂在新品广告片中布光拍摄护肤产品瓶身细节" loading="lazy" width="800" height="500">
+        <div class="card-body">
+          <span class="badge">广告片</span>
+          <h3>新品上市产品广告片</h3>
+          <p>围绕质地与光泽设计三组特写镜头，配合缓慢推拉运镜，突出产品触感与包装细节。</p>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" data-base="154">赞同 154</button>
+            <button class="mini-btn save-btn">收藏</button>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-tag="访谈" data-keywords="访谈 创始人 品牌 故事">
+        <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=800&q=80" alt="九幺视频制作厂在访谈拍摄中与创始人沟通表达节奏" loading="lazy" width="800" height="500">
+        <div class="card-body">
+          <span class="badge">访谈</span>
+          <h3>创始人故事访谈片</h3>
+          <p>前期整理二十余个提问方向，现场双机位拍摄，成片保留真实语气与停顿，更贴近品牌气质。</p>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" data-base="87">赞同 87</button>
+            <button class="mini-btn save-btn">收藏</button>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-tag="宣传片" data-keywords="宣传片 航拍 园区 城市">
+        <img src="https://images.unsplash.com/photo-1508614589041-895b88991e3e?auto=format&fit=crop&w=800&q=80" alt="九幺视频制作厂航拍产业园全景作为宣传片开场镜头" loading="lazy" width="800" height="500">
+        <div class="card-body">
+          <span class="badge">宣传片</span>
+          <h3>产业园区航拍形象片</h3>
+          <p>航拍与地面机位交替推进，形成由宏观到细节的视觉动线，用于招商推介与区位介绍。</p>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" data-base="112">赞同 112</button>
+            <button class="mini-btn save-btn">收藏</button>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-tag="短视频" data-keywords="短视频 直播 切片 电商">
+        <img src="https://images.unsplash.com/photo-1598550476439-6847785fcea6?auto=format&fit=crop&w=800&q=80" alt="九幺视频制作厂为电商客户制作直播切片短视频的剪辑场景" loading="lazy" width="800" height="500">
+        <div class="card-body">
+          <span class="badge">短视频</span>
+          <h3>电商直播切片短视频</h3>
+          <p>从直播素材中提取高光片段，二次剪辑加字幕包装，形成可稳定更新的内容供给。</p>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" data-base="73">赞同 73</button>
+            <button class="mini-btn save-btn">收藏</button>
+          </div>
+        </div>
+      </article>
+    </div>
+    <p class="empty-hint" id="emptyHint">没有找到匹配的案例，请更换关键词或切换类型。</p>
+  </div>
+</section>
+
+<section id="team" class="bg-alt">
+  <div class="container">
+    <div class="section-head">
+      <h2>九幺视频制作厂的主创团队</h2>
+      <p>一个项目背后是完整的工种配合。九幺视频制作厂采用核心主创固定、专项人员灵活补位的组织方式，既控制沟通成本，也保证现场执行力。</p>
+    </div>
+    <div class="talent-grid">
+      <div class="talent">
+        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=400&q=80" alt="九幺视频制作厂导演在拍摄现场与团队沟通分镜方案" loading="lazy" width="400" height="400">
+        <h3>周牧</h3>
+        <span>导演 / 创意策划</span>
+      </div>
+      <div class="talent">
+        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=400&q=80" alt="九幺视频制作厂制片人负责项目排期与客户对接" loading="lazy" width="400" height="400">
+        <h3>林知夏</h3>
+        <span>制片 / 项目统筹</span>
+      </div>
+      <div class="talent">
+        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=400&q=80" alt="九幺视频制作厂摄影师手持电影机进行画面构图拍摄" loading="lazy" width="400" height="400">
+        <h3>陈屿</h3>
+        <span>摄影指导</span>
+      </div>
+      <div class="talent">
+        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=400&q=80" alt="九幺视频制作厂后期剪辑师在调色台前处理影片色彩" loading="lazy" width="400" height="400">
+        <h3>许愿</h3>
+        <span>后期剪辑 / 调色</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="container">
+    <div class="section-head">
+      <h2>关于九幺视频制作厂的常见问题</h2>
+      <p>合作前最常被问到的问题，我们整理在这里。仍有疑问，欢迎直接联系我们。</p>
+    </div>
+    <div id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">九幺视频制作厂最短的制作周期是多久？<span aria-hidden="true"></span></button>
+        <div class="faq-a">一条信息量适中的短视频，从脚本确认到成片交付通常需要五到七个工作日。涉及多地勘景、航拍或复杂后期包装的企业宣传片，建议预留三到四周。紧急项目可以沟通加急排期方案。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">拍摄前需要客户准备哪些资料？<span aria-hidden="true"></span></button>
+        <div class="faq-a">基础资料包括企业简介、产品或服务卖点、目标投放平台，以及希望传达的核心信息。若涉及工厂与园区实拍，提前提供场地动线说明会显著提高现场效率。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">成片会提供哪些交付格式？<span aria-hidden="true"></span></button>
+        <div class="faq-a">默认交付横屏与竖屏两个版本，分辨率以1080P为主，特殊需求可输出4K。同时提供带字幕与无字幕版本，便于不同平台二次编辑与投放。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">九幺视频制作厂是否提供外地拍摄？<span aria-hidden="true"></span></button>
+        <div class="faq-a">可以。团队具备跨城市拍摄经验，会根据项目地点安排设备运输与人员住宿，相关成本在报价中单独列明，透明可核算。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">修改次数如何计算？<span aria-hidden="true"></span></button>
+        <div class="faq-a">粗剪阶段包含一次结构性调整，精剪阶段包含一次细节微调。超出范围的调整会按工作量与客户确认后另行计费，所有变更都会提前书面确认。</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="container">
+    <div class="cta-band">
+      <div>
+        <h2>聊聊你的下一个影像项目</h2>
+        <p>留下需求简述与期望上线时间，九幺视频制作厂会在一个工作日内给出初步方案与预算区间。</p>
+      </div>
+      <div style="display:flex;gap:.7rem;flex-wrap:wrap;">
+        <button class="btn btn-primary" id="copyBtn">复制联系邮箱</button>
+        <a class="btn btn-ghost" href="mailto:hello@jiuyao-video.cn" style="border-color:#fff;color:#fff;">hello@jiuyao-video.cn</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>九幺视频制作厂</h3>
+        <p>专注短视频拍摄制作、企业宣传片与品牌影像定制。以策划、拍摄、后期一体化流程，为客户提供清晰、可靠、可复用的影像内容。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#services">业务范围</a></li>
+          <li><a href="#process">制作流程</a></li>
+          <li><a href="#cases">代表作品</a></li>
+          <li><a href="#team">主创团队</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系方式</h3>
+        <ul>
+          <li>邮箱：hello@jiuyao-video.cn</li>
+          <li>工作时间：周一至周六 9:00-19:00</li>
+          <li>服务范围：全国预约拍摄</li>
+        </ul>
+      </div>
+    </div>
+    <p class="copyright">© 2026 九幺视频制作厂 · 品牌影像内容制作机构</p>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(window.innerWidth<=768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+    });
+  });
+
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  var searchInput=document.getElementById('caseSearch');
+  var tagBtns=document.querySelectorAll('.tag-btn');
+  var cards=document.querySelectorAll('#caseGrid .card');
+  var emptyHint=document.getElementById('emptyHint');
+  var activeTag='all';
+
+  function applyFilter(){
+    var kw=searchInput.value.trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var tag=card.getAttribute('data-tag');
+      var text=(card.textContent+' '+card.getAttribute('data-keywords')).toLowerCase();
+      var tagOk=(activeTag==='all'||tag===activeTag);
+      var kwOk=(kw===''||text.indexOf(kw)>-1);
+      var show=tagOk&&kwOk;
+      card.style.display=show?'flex':'none';
+      if(show)visible++;
+    });
+    emptyHint.style.display=visible===0?'block':'none';
+  }
+
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      tagBtns.forEach(function(b){b.setAttribute('aria-pressed','false');});
+      btn.setAttribute('aria-pressed','true');
+      activeTag=btn.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var base=parseInt(btn.getAttribute('data-base'),10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        btn.textContent='赞同 '+base;
+      }else{
+        btn.classList.add('liked');
+        btn.textContent='已赞同 '+(base+1);
+        showToast('已记录你的赞同');
+      }
+    });
+  });
+
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('saved');
+      btn.textContent=on?'已收藏':'收藏';
+      showToast(on?'已加入收藏列表':'已取消收藏');
+    });
+  });
+
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  var copyBtn=document.getElementById('copyBtn');
+  copyBtn.addEventListener('click',function(){
+    var mail='hello@jiuyao-video.cn';
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(mail).then(function(){
+        showToast('邮箱已复制：'+mail);
+      }).catch(function(){
+        showToast('复制失败，请手动记录：'+mail);
+      });
+    }else{
+      showToast('请手动记录邮箱：'+mail);
+    }
+  });
+
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}
+    else{toTop.classList.remove('show');}
+  });
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
