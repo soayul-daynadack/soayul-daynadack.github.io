@@ -1,0 +1,856 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>www17草.com免费_在线免费观看站_高清资源聚合</title>
+<meta name="description" content="www17草.com免费提供免费在线视频聚合浏览与内容导航，覆盖分类检索、更新资讯与使用指引，帮助访客快速找到想看的内容。">
+<meta name="keywords" content="www17草.com免费,免费在线视频,资源聚合,内容导航,分类检索">
+<meta name="theme-color" content="#0d3b2e">
+<meta property="og:title" content="www17草.com免费_在线免费观看站_高清资源聚合">
+<meta property="og:description" content="www17草.com免费是一个面向访客的免费内容聚合与检索平台，提供分类导航、更新资讯和清晰的使用说明。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#0d3b2e;
+  --brand-2:#14705a;
+  --brand-3:#2f9d7e;
+  --accent:#d9a441;
+  --ink:#152220;
+  --ink-soft:#3b4a47;
+  --line:#dbe6e2;
+  --bg:#f4f8f7;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(13,59,46,.08);
+  --shadow-lg:0 14px 40px rgba(13,59,46,.16);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-2);text-decoration:none;}
+a:hover,a:focus{color:var(--brand);text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px;}
+::selection{background:rgba(217,164,65,.35);}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(13,59,46,.96);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid rgba(255,255,255,.12);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.85rem 0;}
+.logo{
+  font-size:1.18rem;font-weight:800;color:#fff;letter-spacing:.3px;
+  display:flex;align-items:center;gap:.55rem;
+}
+.logo:hover{text-decoration:none;color:#fff;}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand-3),var(--accent));
+  display:grid;place-items:center;color:#0d3b2e;font-weight:900;font-size:.95rem;
+}
+.nav-toggle{
+  margin-left:auto;display:none;background:transparent;border:1px solid rgba(255,255,255,.4);
+  color:#fff;border-radius:10px;padding:.4rem .7rem;font-size:1rem;cursor:pointer;
+}
+.main-nav{margin-left:auto;}
+.main-nav ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0;flex-wrap:wrap;}
+.main-nav a{
+  color:#e4f1ec;padding:.45rem .8rem;border-radius:999px;font-size:.94rem;
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus,.main-nav a.active{
+  background:rgba(255,255,255,.14);color:#fff;text-decoration:none;
+}
+
+/* hero */
+.hero{
+  position:relative;color:#eaf6f1;padding:3.2rem 0 3.6rem;
+  background:radial-gradient(circle at 15% 20%,rgba(47,157,126,.55),transparent 55%),
+             radial-gradient(circle at 85% 10%,rgba(217,164,65,.35),transparent 50%),
+             linear-gradient(160deg,#0d3b2e,#14493a 60%,#0f3a2d);
+  overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),
+                   linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);
+  background-size:44px 44px;pointer-events:none;opacity:.5;
+}
+.hero-inner{position:relative;z-index:1;display:grid;grid-template-columns:1.1fr .9fr;gap:2.4rem;align-items:center;}
+.hero h1{font-size:clamp(1.7rem,3.4vw,2.6rem);line-height:1.3;margin:0 0 1rem;color:#fff;}
+.hero h1 em{font-style:normal;color:var(--accent);}
+.hero p.lead{font-size:1.03rem;color:#cfe6dd;margin:0 0 1.6rem;max-width:34rem;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;}
+.btn{
+  display:inline-block;padding:.72rem 1.35rem;border-radius:999px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--accent);color:#231a05;}
+.btn-primary:hover{background:#e8b95b;text-decoration:none;transform:translateY(-2px);box-shadow:0 10px 24px rgba(217,164,65,.35);}
+.btn-ghost{border-color:rgba(255,255,255,.5);color:#fff;background:transparent;}
+.btn-ghost:hover{background:rgba(255,255,255,.12);text-decoration:none;transform:translateY(-2px);}
+.hero-stats{display:flex;gap:1.4rem;margin-top:1.8rem;flex-wrap:wrap;}
+.hero-stats div{min-width:92px;}
+.hero-stats b{display:block;font-size:1.5rem;color:var(--accent);line-height:1.2;}
+.hero-stats span{font-size:.85rem;color:#b9d5cb;}
+.hero-card{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);
+  border-radius:var(--radius);padding:1rem;box-shadow:var(--shadow-lg);
+  backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:10px;aspect-ratio:16/10;object-fit:cover;}
+.hero-card figcaption{font-size:.84rem;color:#c9e2d9;padding-top:.6rem;}
+
+/* sections */
+section{padding:3.2rem 0;}
+.section-head{max-width:44rem;margin-bottom:1.9rem;}
+.section-head h2{font-size:clamp(1.35rem,2.4vw,1.85rem);margin:0 0 .55rem;color:var(--brand);}
+.section-head p{color:var(--ink-soft);margin:0;font-size:.98rem;}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--brand-2);background:rgba(20,112,90,.1);padding:.22rem .7rem;border-radius:999px;margin-bottom:.7rem;
+}
+
+/* tools */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:.9rem 1rem;box-shadow:var(--shadow);margin-bottom:1.4rem;
+}
+.search-box{display:flex;align-items:center;gap:.5rem;flex:1;min-width:220px;}
+.search-box input{
+  flex:1;padding:.6rem .9rem;border-radius:10px;border:1px solid var(--line);
+  font-size:.94rem;background:#fbfdfc;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand-3);box-shadow:0 0 0 3px rgba(47,157,126,.15);outline:none;}
+.chips{display:flex;gap:.45rem;flex-wrap:wrap;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.4rem .9rem;border-radius:999px;font-size:.86rem;cursor:pointer;transition:.18s;
+}
+.chip:hover{border-color:var(--brand-3);color:var(--brand);}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand);}
+.result-tip{font-size:.86rem;color:var(--ink-soft);margin:0 0 1rem;}
+
+/* card grid */
+.grid{display:grid;gap:1.15rem;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:var(--brand-3);}
+.card figure{margin:0;position:relative;overflow:hidden;}
+.card img{aspect-ratio:16/10;object-fit:cover;transition:transform .4s;}
+.card:hover img{transform:scale(1.06);}
+.card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;flex:1;}
+.card h3{font-size:1.02rem;margin:0 0 .45rem;color:var(--brand);}
+.card p{font-size:.88rem;color:var(--ink-soft);margin:0 0 .85rem;flex:1;}
+.badge{
+  position:absolute;top:.6rem;left:.6rem;background:rgba(13,59,46,.86);color:#fff;
+  font-size:.74rem;padding:.16rem .6rem;border-radius:999px;letter-spacing:.04em;
+}
+.card-foot{display:flex;align-items:center;gap:.5rem;flex-wrap:wrap;font-size:.82rem;color:var(--ink-soft);}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.3rem;border:1px solid var(--line);background:#fff;
+  color:var(--ink-soft);border-radius:999px;padding:.3rem .7rem;font-size:.82rem;cursor:pointer;transition:.18s;
+}
+.icon-btn:hover{border-color:var(--brand-3);color:var(--brand);}
+.icon-btn.liked{background:rgba(217,164,65,.16);border-color:var(--accent);color:#8a6312;}
+.icon-btn.saved{background:rgba(20,112,90,.12);border-color:var(--brand-2);color:var(--brand);}
+.empty{display:none;padding:2rem;text-align:center;color:var(--ink-soft);background:#fff;border:1px dashed var(--line);border-radius:var(--radius);}
+
+/* info grid */
+.info-grid{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));}
+.info-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.25rem;box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s;
+}
+.info-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);}
+.info-card h3{margin:.6rem 0 .5rem;font-size:1.05rem;color:var(--brand);}
+.info-card p{margin:0;font-size:.92rem;color:var(--ink-soft);}
+.num{
+  width:38px;height:38px;border-radius:11px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand-3),var(--brand-2));color:#fff;font-weight:800;
+}
+
+/* article / split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center;}
+.split-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-lg);}
+.split-figure img{aspect-ratio:4/3;object-fit:cover;}
+.split h2{font-size:clamp(1.3rem,2.3vw,1.8rem);color:var(--brand);margin:0 0 .8rem;}
+.split p{color:var(--ink-soft);margin:0 0 .9rem;font-size:.96rem;}
+.checklist{list-style:none;padding:0;margin:0;}
+.checklist li{position:relative;padding-left:1.5rem;margin-bottom:.5rem;font-size:.93rem;color:var(--ink-soft);}
+.checklist li::before{
+  content:"";position:absolute;left:0;top:.55em;width:.62rem;height:.62rem;border-radius:50%;
+  background:var(--brand-3);
+}
+
+/* news list */
+.news-list{display:grid;gap:.9rem;}
+.news-item{
+  display:grid;grid-template-columns:auto 1fr auto;gap:1rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:.9rem 1.1rem;box-shadow:var(--shadow);transition:border-color .2s,transform .2s;
+}
+.news-item:hover{border-color:var(--brand-3);transform:translateX(4px);}
+.news-date{
+  background:rgba(20,112,90,.1);color:var(--brand);border-radius:10px;padding:.4rem .6rem;
+  text-align:center;font-size:.8rem;line-height:1.3;min-width:64px;
+}
+.news-date b{display:block;font-size:1.1rem;}
+.news-item h3{margin:0 0 .25rem;font-size:.98rem;color:var(--ink);}
+.news-item p{margin:0;font-size:.87rem;color:var(--ink-soft);}
+.tag{font-size:.74rem;color:var(--brand-2);background:rgba(47,157,126,.12);padding:.15rem .55rem;border-radius:999px;}
+
+/* faq */
+.faq{display:grid;gap:.7rem;max-width:56rem;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;cursor:pointer;
+  padding:1rem 1.1rem;font-size:.98rem;font-weight:600;color:var(--brand);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;
+}
+.faq-q:hover{background:rgba(47,157,126,.06);}
+.faq-q .plus{font-size:1.15rem;color:var(--brand-3);transition:transform .25s;flex:0 0 auto;}
+.faq-item.open .plus{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;}
+.faq-a p{margin:0;padding:0 1.1rem 1.05rem;color:var(--ink-soft);font-size:.92rem;}
+
+/* cta */
+.cta{
+  background:linear-gradient(135deg,#0d3b2e,#14705a);color:#eaf6f1;
+  border-radius:22px;padding:2.4rem 1.8rem;text-align:center;box-shadow:var(--shadow-lg);
+}
+.cta h2{color:#fff;margin:0 0 .8rem;font-size:clamp(1.3rem,2.4vw,1.8rem);}
+.cta p{color:#cfe6dd;margin:0 auto 1.5rem;max-width:40rem;font-size:.96rem;}
+.cta .btn-primary{box-shadow:0 10px 26px rgba(0,0,0,.25);}
+
+/* footer */
+.site-footer{background:#0b2f25;color:#b9d5cb;padding:2.6rem 0 1.6rem;margin-top:2rem;}
+.footer-grid{display:grid;gap:1.8rem;grid-template-columns:1.4fr 1fr 1fr 1fr;}
+.site-footer h4{color:#fff;font-size:.95rem;margin:0 0 .8rem;}
+.site-footer p{font-size:.86rem;margin:0 0 .7rem;line-height:1.7;}
+.site-footer ul{list-style:none;padding:0;margin:0;}
+.site-footer li{margin-bottom:.42rem;}
+.site-footer a{color:#b9d5cb;font-size:.86rem;}
+.site-footer a:hover{color:#fff;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem;font-size:.82rem;
+}
+
+/* toast & top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);
+  background:rgba(13,59,46,.95);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.28s;z-index:99;
+  box-shadow:var(--shadow-lg);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+  box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:.25s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--brand-2);}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .split{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:rgba(13,59,46,.99);
+    border-bottom:1px solid rgba(255,255,255,.12);display:none;padding:.8rem 4vw 1rem;
+  }
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;gap:.2rem;}
+  .main-nav a{display:block;padding:.6rem .8rem;}
+  .hero{padding:2.4rem 0 2.8rem;}
+  .hero-stats b{font-size:1.25rem;}
+  section{padding:2.4rem 0;}
+  .news-item{grid-template-columns:auto 1fr;gap:.8rem;}
+  .news-item .tag{grid-column:1/-1;justify-self:start;}
+  .footer-grid{grid-template-columns:1fr;}
+  .cta{padding:1.9rem 1.2rem;}
+}
+@media (max-width:480px){
+  .wrap{width:94vw;}
+  .grid{grid-template-columns:1fr;}
+  .hero-actions .btn{flex:1;text-align:center;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="www17草.com免费 首页">
+      <span class="logo-mark" aria-hidden="true">17</span>
+      www17草.com免费
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#home">首页</a></li>
+        <li><a href="#library">内容库</a></li>
+        <li><a href="#guide">使用指引</a></li>
+        <li><a href="#news">更新资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" id="home">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow" style="color:#d9a441;background:rgba(217,164,65,.16)">www17草.com免费 · 内容聚合</span>
+        <h1>www17草.com免费，让<em>免费浏览</em>与内容检索更简单</h1>
+        <p class="lead">
+          www17草.com免费是一个面向大众的免费内容聚合与导航站点。我们把分散在不同频道的资源按主题重新整理，
+          用清晰的分类标签、稳定的检索入口和持续的内容更新，帮助每一位访客用更少的时间找到自己想看的内容。
+        </p>
+        <div class="hero-actions">
+          <button class="btn btn-primary" id="exploreBtn">浏览内容库</button>
+          <a class="btn btn-ghost" href="#guide">查看使用指引</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>38+</b><span>精细分类频道</span></div>
+          <div><b>1200+</b><span>长期维护条目</span></div>
+          <div><b>每日</b><span>内容更新巡检</span></div>
+          <div><b>7×24</b><span>访问状态监测</span></div>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=70"
+             alt="www17草.com免费内容聚合平台的多人在线浏览与检索场景" loading="eager">
+        <figcaption>www17草.com免费 · 多人协作浏览与检索的日常使用场景</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="library">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">内容库</span>
+        <h2>按主题浏览 www17草.com免费 的频道内容</h2>
+        <p>下面是我们长期维护的频道集合，每一条都经过人工整理与描述补充。你可以用搜索框快速过滤，也可以点击标签做主题筛选。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label for="searchInput" class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">搜索频道</label>
+          <input id="searchInput" type="search" placeholder="搜索频道名称或关键词，例如：影视、音乐、学习……" autocomplete="off">
+        </div>
+        <div class="chips" id="chips" role="group" aria-label="标签筛选">
+          <button class="chip active" data-filter="all">全部</button>
+          <button class="chip" data-filter="video">影视</button>
+          <button class="chip" data-filter="music">音乐</button>
+          <button class="chip" data-filter="study">学习</button>
+          <button class="chip" data-filter="life">生活</button>
+        </div>
+      </div>
+
+      <p class="result-tip" id="resultTip">当前显示全部频道，共 8 个条目。</p>
+
+      <div class="grid" id="cardGrid">
+        <article class="card" data-cat="video" data-search="影视 剧集 电影 热播 免费">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=640&q=70" alt="www17草.com免费影视频道中热播剧集与电影的聚合浏览界面" loading="lazy">
+            <span class="badge">影视</span>
+          </figure>
+          <div class="card-body">
+            <h3>热播剧集速览</h3>
+            <p>按地区与年份整理的热播剧集清单，附简要看点说明，方便快速判断是否符合口味。</p>
+            <div class="card-foot">
+              <button class="icon-btn like" data-count="128">👍 128</button>
+              <button class="icon-btn save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="video" data-search="影视 电影 片单 经典 免费">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=640&q=70" alt="www17草.com免费电影频道按类型整理的电影片单页面" loading="lazy">
+            <span class="badge">影视</span>
+          </figure>
+          <div class="card-body">
+            <h3>类型电影片单</h3>
+            <p>动作、剧情、喜剧、纪录片四大类型的长期片单，每条都配有简短的内容概述。</p>
+            <div class="card-foot">
+              <button class="icon-btn like" data-count="96">👍 96</button>
+              <button class="icon-btn save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="music" data-search="音乐 歌单 电台 免费 收听">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=640&q=70" alt="www17草.com免费音乐歌单频道中的播放列表与电台推荐" loading="lazy">
+            <span class="badge">音乐</span>
+          </figure>
+          <div class="card-body">
+            <h3>主题歌单合集</h3>
+            <p>按场景划分的歌单索引，覆盖通勤、专注、运动与夜晚放松等常见收听需求。</p>
+            <div class="card-foot">
+              <button class="icon-btn like" data-count="74">👍 74</button>
+              <button class="icon-btn save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="study" data-search="学习 课程 教程 技能 免费">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=640&q=70" alt="www17草.com免费学习频道中的在线课程与技能教程聚合" loading="lazy">
+            <span class="badge">学习</span>
+          </figure>
+          <div class="card-body">
+            <h3>技能学习路径</h3>
+            <p>把零散教程串联成可执行的阶段路径，从入门到进阶一步一个脚印地推进。</p>
+            <div class="card-foot">
+              <button class="icon-btn like" data-count="112">👍 112</button>
+              <button class="icon-btn save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="study" data-search="学习 阅读 书籍 知识 免费">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=640&q=70" alt="www17草.com免费阅读频道整理的知识类书籍与长文目录" loading="lazy">
+            <span class="badge">学习</span>
+          </figure>
+          <div class="card-body">
+            <h3>知识阅读目录</h3>
+            <p>精选长文与书籍导读目录，适合在碎片时间里完成一次有收获的阅读。</p>
+            <div class="card-foot">
+              <button class="icon-btn like" data-count="58">👍 58</button>
+              <button class="icon-btn save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="life" data-search="生活 美食 烹饪 家常 免费">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=640&q=70" alt="www17草.com免费生活频道中的家常菜谱与烹饪技巧专栏" loading="lazy">
+            <span class="badge">生活</span>
+          </figure>
+          <div class="card-body">
+            <h3>家常菜谱专栏</h3>
+            <p>按食材与耗时分类的家常做法，兼顾厨房新手的可操作性与口味的稳定性。</p>
+            <div class="card-foot">
+              <button class="icon-btn like" data-count="143">👍 143</button>
+              <button class="icon-btn save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="life" data-search="生活 旅行 出行 攻略 免费">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=640&q=70" alt="www17草.com免费旅行频道中的短途出行路线与攻略整理" loading="lazy">
+            <span class="badge">生活</span>
+          </figure>
+          <div class="card-body">
+            <h3>短途出行攻略</h3>
+            <p>周末两日游的路线、交通与时间安排建议，适合临时起意的轻松出行。</p>
+            <div class="card-foot">
+              <button class="icon-btn like" data-count="87">👍 87</button>
+              <button class="icon-btn save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="video" data-search="影视 综艺 纪录片 免费 解说">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=640&q=70" alt="www17草.com免费纪录片与综艺解说频道的专题整理" loading="lazy">
+            <span class="badge">影视</span>
+          </figure>
+          <div class="card-body">
+            <h3>纪录片与专题</h3>
+            <p>自然、人文、科技三类纪录片的专题汇编，附看点索引，方便按兴趣切入。</p>
+            <div class="card-foot">
+              <button class="icon-btn like" data-count="65">👍 65</button>
+              <button class="icon-btn save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="empty" id="emptyState">没有找到匹配的频道，试试更换关键词，例如「影视」「学习」或「生活」。</div>
+    </div>
+  </section>
+
+  <section id="guide" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">使用指引</span>
+        <h2>三步上手 www17草.com免费 的日常浏览流程</h2>
+        <p>我们尽量把交互做得简单直观，第一次访问也能在短时间内找到入口。下面是大多数访客的常见路径。</p>
+      </div>
+      <div class="info-grid">
+        <div class="info-card">
+          <div class="num" aria-hidden="true">1</div>
+          <h3>先确定你的需求类型</h3>
+          <p>是想找一部剧集、一张歌单，还是想学一项新技能？先想清目标，再进入对应频道，
+            能显著减少在无关内容上来回跳转的时间。</p>
+        </div>
+        <div class="info-card">
+          <div class="num" aria-hidden="true">2</div>
+          <h3>用搜索和标签缩小范围</h3>
+          <p>内容库上方的搜索框支持关键词即时过滤，配合标签筛选，可以在几秒内把候选条目压缩到你真正关心的那一小部分。</p>
+        </div>
+        <div class="info-card">
+          <div class="num" aria-hidden="true">3</div>
+          <h3>收藏并持续关注更新</h3>
+          <p>看到合适的条目可以点收藏，方便下次回来继续；更新资讯会告诉你最近有哪些频道做了补充和调整。</p>
+        </div>
+      </div>
+
+      <div class="split" style="margin-top:2.6rem;">
+        <figure class="split-figure">
+          <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=900&q=70"
+               alt="访客使用 www17草.com免费 检索并整理心仪内容的工作场景" loading="lazy">
+        </figure>
+        <div>
+          <h2>为什么把检索做得这么细？</h2>
+          <p>
+            内容越多，找到想要的东西就越难。www17草.com免费 在设计浏览体验时，把「能否快速判断内容是否合适」
+            放在第一位：每一条目都有明确的主题归属和一句话描述，避免点进去才发现完全不对路。
+          </p>
+          <p>
+            同时，我们为每个频道标注了更新节奏与内容规模，这样你就能判断一个频道值不值得长期关注，
+            而不是每次都重新试错。
+          </p>
+          <ul class="checklist">
+            <li>条目均有独立描述，不靠模糊标题吸引点击。</li>
+            <li>分类标签统一口径，跨频道检索结果可预期。</li>
+            <li>收藏与筛选状态在本次会话中保持，减少重复操作。</li>
+            <li>页面在手机与桌面端都保持同样的信息密度。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">更新资讯</span>
+        <h2>www17草.com免费 近期频道动态</h2>
+        <p>频道调整、内容补充与体验优化的记录，按时间倒序排列，帮助你了解平台最近的更新重点。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <div class="news-date"><b>03</b>12月</div>
+          <div>
+            <h3>内容库筛选体验升级</h3>
+            <p>搜索框支持即时过滤后，配合标签筛选可以在一次输入内完成两个维度的收窄，结果提示同步显示当前匹配数量。</p>
+          </div>
+          <span class="tag">体验优化</span>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><b>27</b>11月</div>
+          <div>
+            <h3>影视频道新增专题汇编</h3>
+            <p>纪录片与专题频道完成一轮整理，按自然、人文、科技重新归类，并补充了每条内容的看点索引。</p>
+          </div>
+          <span class="tag">内容更新</span>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><b>19</b>11月</div>
+          <div>
+            <h3>学习路径栏目重排</h3>
+            <p>技能学习路径按入门、进阶、实战三个阶段重排，便于访客按自身水平直接挑选起点。</p>
+          </div>
+          <span class="tag">内容更新</span>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><b>08</b>11月</div>
+          <div>
+            <h3>移动端阅读行高调整</h3>
+            <p>针对窄屏设备调整了正文行高与段落间距，长文本阅读时的视觉疲劳有所缓解。</p>
+          </div>
+          <span class="tag">体验优化</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于 www17草.com免费 的常见疑问</h2>
+        <p>以下是访客最常提出的几个问题，点击标题即可展开查看说明。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">www17草.com免费 是什么性质的站点？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>它是一个面向普通访客的免费内容聚合与导航平台，核心工作是把分散的内容按主题归类，并提供稳定的检索与筛选入口，让查找过程更省时间。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">使用站点需要注册账号吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>浏览与搜索不需要注册，打开即可使用。收藏、点赞这类状态变化仅在本次会话中生效，刷新后会重置，便于你随时重新整理。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">频道里的内容多久更新一次？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>平台保持每日巡检，重点频道的新增与调整会记录在「更新资讯」栏目中。你可以定期查看该栏目，了解最近的改版与补充情况。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">在手机上使用体验如何？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>页面采用响应式布局，导航在窄屏下折叠为菜单按钮，卡片自动堆叠为单列，图片按容器宽度等比缩放，整体信息密度与桌面端保持一致。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如果发现频道描述有误怎么办？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>你可以通过页面底部的联系方式反馈具体条目名称与问题描述，我们会在核实后进行修正，并把修正记录同步到更新资讯栏目。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="wrap">
+      <div class="cta">
+        <h2>一起把 www17草.com免费 的内容库做得更好</h2>
+        <p>
+          如果你熟悉某个领域，愿意帮助整理频道条目、补充描述或提出分类建议，欢迎加入我们的内容协作计划。
+          你的每一次反馈，都会让下一位访客的查找过程更顺畅。
+        </p>
+        <button class="btn btn-primary" id="joinBtn">填写协作意向</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>www17草.com免费</h4>
+        <p>免费内容聚合与导航平台，专注把分散的资源按主题整理成清晰可检索的频道集合，帮助访客高效找到想要的内容。</p>
+      </div>
+      <div>
+        <h4>频道入口</h4>
+        <ul>
+          <li><a href="#library">内容库总览</a></li>
+          <li><a href="#guide">使用指引</a></li>
+          <li><a href="#news">更新资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>主题标签</h4>
+        <ul>
+          <li><a href="#library">影视聚合频道</a></li>
+          <li><a href="#library">音乐歌单频道</a></li>
+          <li><a href="#library">技能学习频道</a></li>
+          <li><a href="#library">生活内容频道</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与反馈</h4>
+        <ul>
+          <li><a href="#join">内容协作申请</a></li>
+          <li><a href="#faq">条目纠错说明</a></li>
+          <li><a href="mailto:hello@example.com">hello@example.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 www17草.com免费 · 内容聚合与导航</span>
+      <span>页面内容持续整理中，欢迎反馈改进建议</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "www17草.com免费",
+  "alternateName": "17草免费内容聚合站",
+  "url": "https://www17cao.com/",
+  "description": "www17草.com免费提供免费内容聚合与导航服务，覆盖分类检索、使用指引与更新资讯。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "www17草.com免费",
+    "email": "hello@example.com"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 搜索 + 标签筛选 */
+  var input = document.getElementById('searchInput');
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#cardGrid .card');
+  var tip = document.getElementById('resultTip');
+  var empty = document.getElementById('emptyState');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var kw = (input.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = (currentCat === 'all') || (card.dataset.cat === currentCat);
+      var text = (card.dataset.search + ' ' + card.textContent).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) > -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    tip.textContent = '当前显示 ' + visible + ' 个条目' + (kw ? '，关键词「' + kw + '」' : '') +
+                      (currentCat !== 'all' ? '，标签已筛选' : '') + '。';
+    empty.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  input.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentCat = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  /* 点赞与收藏 */
+  document.addEventListener('click', function(e){
+    var like = e.target.closest('.like');
+    if(like){
+      var n = parseInt(like.dataset.count, 10) || 0;
+      if(like.classList.contains('liked')){
+        like.classList.remove('liked');
+        like.dataset.count = n - 1;
+        like.textContent = '👍 ' + (n - 1);
+      }else{
+        like.classList.add('liked');
+        like.dataset.count = n + 1;
+        like.textContent = '👍 ' + (n + 1);
+        showToast('已点赞，感谢你的反馈');
+      }
+      return;
+    }
+    var save = e.target.closest('.save');
+    if(save){
+      var on = save.classList.toggle('saved');
+      save.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏，本次会话内保持' : '已取消收藏');
+    }
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var btn = item.querySelector('.faq-q');
+    var panel = item.querySelector('.faq-a');
+    btn.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      panel.style.maxHeight = open ? panel.scrollHeight + 'px' : '0px';
+    });
+  });
+
+  /* 浏览内容库按钮 */
+  var exploreBtn = document.getElementById('exploreBtn');
+  exploreBtn.addEventListener('click', function(){
+    document.getElementById('library').scrollIntoView({behavior:'smooth'});
+  });
+
+  /* 协作入口 */
+  document.getElementById('joinBtn').addEventListener('click', function(){
+    showToast('协作意向表单正在准备中，感谢你的关注');
+  });
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){
+      toastEl.classList.remove('show');
+    }, 2200);
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){
+      toTop.classList.add('show');
+    }else{
+      toTop.classList.remove('show');
+    }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var sections = document.querySelectorAll('main section[id]');
+  var navLinks = document.querySelectorAll('.main-nav a');
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 120;
+    var activeId = 'top';
+    sections.forEach(function(sec){
+      if(sec.offsetTop <= pos) activeId = sec.id;
+    });
+    navLinks.forEach(function(a){
+      var href = a.getAttribute('href').replace('#','');
+      a.classList.toggle('active', href === activeId);
+    });
+  }, {passive:true});
+
+})();
+</script>
+</body>
+</html>
